@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T15:11:01.638Z",
+  "lastUpdated": "2026-12-02T20:54:09.635Z",
   "teams": {
     "108": [
       {
@@ -201,22 +201,10 @@
     ],
     "118": [
       {
-        "playerName": "Carlos Estévez",
-        "injury": "Right rotator cuff strain",
-        "expectedReturn": "2027",
-        "status": "Had shoulder surgery on Sept. 8, ending his season."
-      },
-      {
         "playerName": "Beck Way",
         "injury": "Right shoulder discomfort",
         "expectedReturn": "2027",
         "status": "Originally on IL because of back spasms, but returned from rehab assignment Aug. 27 because of shoulder injury. Required three-plus weeks of rest, so shut down for year."
-      },
-      {
-        "playerName": "Nick Mears",
-        "injury": "Thoracic outlet syndrome",
-        "expectedReturn": "2027",
-        "status": "After dealing with shoulder issues for most of the summer, was diagnosed with TOS on Aug. 25 and had season-ending surgery."
       },
       {
         "playerName": "Luinder Avila",
@@ -235,18 +223,6 @@
         "injury": "Left elbow surgery",
         "expectedReturn": "2027",
         "status": "Underwent a UCL repair July 1 and facing a 10-12 month return-to-play timeline."
-      },
-      {
-        "playerName": "Jonathan India",
-        "injury": "Left shoulder subluxation",
-        "expectedReturn": "2027",
-        "status": "Underwent left labral repair surgery on April 28, ending his season."
-      },
-      {
-        "playerName": "Alec Marsh",
-        "injury": "Right shoulder surgery",
-        "expectedReturn": "2027",
-        "status": "After missing 2025 with shoulder issues, underwent right labral surgery in October. Won't pitch in 2026."
       }
     ],
     "119": [
@@ -740,20 +716,13 @@
         "status": "Missed the 2026 season after tearing his right ACL during a collision at first base in a Grapefruit League game on March 8."
       }
     ],
-    "145": [
-      {
-        "playerName": "Luis Castillo",
-        "injury": "Right shoulder impingement",
-        "expectedReturn": "2027",
-        "status": "Castillo struggled mightily after coming to the White Sox, posting an 8.42 ERA over nine appearances."
-      }
-    ],
+    "145": [],
     "146": [
       {
         "playerName": "Jakob Marsee",
         "injury": "Left elbow discomfort",
         "expectedReturn": "April/May",
-        "status": "Underwent UCL repair with an internal brace on Oct. 12. Return-to-play timeline is six months."
+        "status": "Expected to only DH beginning of 2027 season while building back arm strength. Underwent UCL repair with an internal brace on Oct. 12. Return-to-play timeline is six months."
       },
       {
         "playerName": "Max Meyer",
@@ -815,13 +784,13 @@
         "playerName": "Max Fried",
         "injury": "Bone spur in left elbow",
         "expectedReturn": "2027",
-        "status": "Fried had a bone spur removed from his pitching elbow in early November, with six weeks of rest and rehab prescribed. Fried will begin his training program in the second week of December and should be ready for Spring Training, Cashman said."
+        "status": "Fried had a bone spur removed from his pitching elbow in early November, with six weeks of rest and rehab prescribed. Fried will begin his training program in the second week of December and should be ready for Spring Training, general manager Brian Cashman said."
       },
       {
         "playerName": "Clarke Schmidt",
         "injury": "Right biceps neuritis",
         "expectedReturn": "2027",
-        "status": "Was shut down from throwing as of Sept. 24 and inactive for the postseason. Felt discomfort in his right biceps while warming up Sept. 20 at Arizona. Finishing off his rehab progression at rehab facility near Atlanta, Cashman said. Expected to be ready for Spring Training."
+        "status": "Was shut down from throwing as of Sept. 24 and inactive for the postseason. Felt discomfort in his right biceps while warming up Sept. 20 at Arizona. Finishing off his rehab progression at rehab facility near Atlanta, general manager Brian Cashman said. Expected to be ready for Spring Training."
       },
       {
         "playerName": "Angel Chivilli",
@@ -833,7 +802,7 @@
         "playerName": "Kervin Castro",
         "injury": "Right elbow neuritis",
         "expectedReturn": "2027",
-        "status": "Will enter the offseason hoping to avoid surgery. Landed on injured list after Aug. 9 appearance and explored surgery in consultation with Dr. Keith Meister in late August."
+        "status": "Entered the offseason hoping to avoid surgery. Landed on injured list after Aug. 9 appearance and explored surgery in consultation with Dr. Keith Meister in late August."
       }
     ],
     "158": [
